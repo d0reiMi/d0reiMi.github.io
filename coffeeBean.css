@@ -1,0 +1,386 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+    font-size: 14px;
+    color: #222222;
+    background-color: white;
+}
+
+a {
+    text-decoration: none;
+    color: #222222;
+}
+
+ul {
+    list-style-type: none;
+}
+
+.container {
+    width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.clear {
+    clear: both;
+}
+
+#header {
+    height: 62px;
+    background-color: white;
+}
+
+.logo {
+    float: left;
+    font-size: 28px;
+    color: #8a6a5e;
+    padding-top: 15px;
+}
+
+.nav-links {
+    float: right;
+    padding-top: 22px;
+}
+
+.nav-links li {
+    display: inline-block;
+    margin-left: 20px;
+}
+
+.nav-links li a {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.hero {
+    height: 530px;
+    background-color: #1a1008;
+    background-image: url('pics/imgHeader.webp');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    padding-top: 190px;
+}
+
+.hero-title {
+    font-size: 54px;
+    color: #8a6a5e;
+    letter-spacing: 1px;
+}
+
+.hero-text {
+    color: white;
+    font-size: 13px;
+    margin-top: 8px;
+    margin-bottom: 14px;
+}
+
+.btn-dark {
+    display: inline-block;
+    background-color: #3a3029;
+    color: white;
+    padding: 13px 18px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.tiles {
+    margin-top: 40px;
+}
+
+.tile {
+    float: left;
+    width: 48.5%;
+    height: 280px;
+    padding: 90px 40px 0px 40px;
+    color: white;
+}
+
+.tile-right {
+    float: right;
+}
+
+.tile h2 {
+    font-size: 30px;
+    text-shadow: 2px 2px 3px #000000;
+}
+
+.tile a {
+    display: inline-block;
+    margin-top: 10px;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.tile-1 {
+    background-color: #9c8571;
+    background-image: url('pics/cupCoffee.webp');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+.tile-2 {
+    background-color: #4a2e18;
+    background-image: url('pics/cBeans.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+.tile-3 {
+    background-color: #3a2a1c;
+    background-image: url('pics/roastBean.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+.tile-4 {
+    background-color: #4a4440;
+    background-image: url('pics/barista.webp');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+.tile-5 {
+    background-color: #b88f6a;
+    background-image: url('pics/drinkCof.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+.tile-6 {
+    background-color: #6b5240;
+    background-image: url('pics/infoCof.webp');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+.small-title {
+    text-align: center;
+    color: #c49a6c;
+    font-style: italic;
+    font-size: 13px;
+    margin-top: 55px;
+}
+
+.section-title {
+    width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 6px;
+    margin-bottom: 30px;
+    padding-bottom: 5px;
+    text-align: center;
+    font-size: 18px;
+    border-bottom: 2px solid #c49a6c;
+}
+
+.product {
+    float: left;
+    width: 24.5%;
+    margin-right: 0.5%;
+    margin-bottom: 14px;
+}
+
+.product-img {
+    height: 276px;
+    background-color: #d4d4d4;
+    overflow: hidden;
+}
+
+.product h4 {
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+.product p {
+    font-size: 13px;
+}
+
+.stars {
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.banner {
+    height: 280px;
+    margin-top: 40px;
+    padding-top: 95px;
+    background-color: #1c2a1a;
+    background-image: url('pics/cofHed2.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    color: white;
+    text-align: center;
+}
+
+.banner-small {
+    font-style: italic;
+    font-size: 12px;
+}
+
+.banner h2 {
+    font-size: 30px;
+    margin-top: 4px;
+    margin-bottom: 14px;
+}
+
+.btn-light {
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.25);
+    color: white;
+    padding: 11px 18px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+#reservation {
+    margin-top: 70px;
+    margin-bottom: 50px;
+}
+
+.form-box {
+    width: 49%;
+    padding: 24px 28px;
+    background-color: #f2f2f2;
+}
+
+.form-left { float: left; }
+.form-right { float: right; }
+
+label {
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    display: block;
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 16px;
+    border: 0px;
+    background-color: white;
+    font-size: 11px;
+}
+
+textarea {
+    height: 120px;
+}
+
+.form-heading {
+    text-align: center;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.form-box input[type="radio"],
+.form-box input[type="checkbox"],
+.form-box .form-heading label {
+    display: inline;
+}
+
+#terms + label {
+    display: inline;
+}
+
+button {
+    display: block;
+    width: 100%;
+    margin-top: 6px;
+    padding: 12px;
+    border: 0px;
+    background-color: #c49a6c;
+    color: white;
+    font-weight: bold;
+    font-size: 11px;
+}
+
+#payment-methods {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+#footer {
+    background-color: #2a1a10;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    color: white;
+    padding-top: 40px;
+}
+
+.footer-col {
+    float: left;
+    width: 25%;
+    padding-right: 20px;
+    padding-bottom: 40px;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.footer-col h3 {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.footer-col span {
+    color: #b58f7a;
+}
+
+.footer-col table {
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.footer-col th,
+.footer-col td {
+    padding-right: 14px;
+    font-size: 11px;
+}
+
+.footer-col h3 + input {
+    width: 110px;
+    padding: 9px;
+    border: 0px;
+}
+
+.footer-col button {
+    display: inline-block;
+    width: 70px;
+    margin-top: 0px;
+    padding: 9px;
+    font-size: 10px;
+}
+
+.copyright {
+    background-color: #1b1411;
+    padding-top: 14px;
+    padding-bottom: 14px;
+    font-size: 11px;
+}
+
+.copy-left { float: left; }
+.copy-right { float: right; }
